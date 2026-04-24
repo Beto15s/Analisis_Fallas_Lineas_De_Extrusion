@@ -1,2 +1,2 @@
 # Analisis_Fallas_Lineas_De_Extrusion
-Analisis en base a datos obtenidos acerca del tiempo muerto generado por cada falla en un mes en lineas de extrusion de cobre.
+Con base al tiempo muerto que se generaba en las lineas de extrusion de cobre, se buscaron los mayores contribuyentes para poder disminuir el tiempo muerto, contando con la informacion de los distintos turnos, las maquinas que se utilizaron, el operador que la utilizo asi como del tipo de falla que se presento.
